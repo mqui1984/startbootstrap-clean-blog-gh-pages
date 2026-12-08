@@ -1,4 +1,4 @@
-/* Hand-written stylesheet for scratch.html */
+/* Hand-written stylesheet for fromscratch.html */
 :root {
   --bg: #0c1b33;
   --panel: #f2f5f0;
@@ -91,7 +91,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   border: 0;
 }
 
-.viz-wrap { position: relative; height: 560px; }
+.viz-wrap { position: relative; height: 700px; }
 
 ol > li { margin-bottom: 0.8rem; }
 ol ul, ul ul { margin-top: 0.3rem; }
